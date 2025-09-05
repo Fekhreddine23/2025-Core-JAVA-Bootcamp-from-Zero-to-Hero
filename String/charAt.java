@@ -1,0 +1,9 @@
+package String;
+
+public class charAt {
+    public static void main(String[] args) {
+        String str = "Hello, World!";
+        char ch = str.charAt(7);
+        System.out.println("Character at index 7: " + ch); // Output: Character at index 7: W
+    }
+}
